@@ -1,0 +1,115 @@
+# ============================================================
+#  Srishti & Ajay wedding invitation: every detail on the page
+# ============================================================
+#  Change a value, save this file, and reload the page.
+#
+#  Rules that keep it working
+#    - Keep the indentation exactly as it is (spaces, never tabs).
+#    - Put text inside "double quotes" if it contains a colon
+#      followed by a space, or starts with a symbol such as [ & * ! | >
+#    - Anything written in [square brackets] is shown as a dashed
+#      "still to fill in" note, so you can spot what is missing.
+#    - Pictures and the song are files in this folder. Put a new
+#      file in img/ (or audio/) and write its path here.
+#    - If this file has a mistake, the page shows a red note at the
+#      top with the line number, and uses its built-in details.
+# ============================================================
+
+show_first: bride             # bride or groom: whose name and family come first
+
+bride:
+  name: Srishti
+  family:                     # the lines under her name in the letter
+    - "Granddaughter of [names to be added]"
+    - "Daughter of [names to be added]"
+
+groom:
+  name: Ajay
+  family:
+    - Grandson of Late Chinni Lakshmana Rao & Late Chinni Hymavathi
+    - Son of Narasimha Chinni & Renuka Chinni
+    - Hyderabad
+
+hosts:
+  family: Baranwal Family     # "Baranwal Family invites you", and the sign-off at the end
+  blessing: "|| Shree Ganeshay Namah ||"
+  cover_greeting: Shubh Vivah # the small line above the names on the silk cover
+
+wedding:
+  first_day: 2027-02-14       # year-month-day. Drives the calendar, the countdown and the weekday names
+  last_day: 2027-02-15
+  dates_text: 14 & 15 February 2027
+  city: Varanasi
+  timezone: Asia/Kolkata      # used by the "Add to calendar" links
+
+pictures:
+  couple: img/couple.webp     # the two of you on the front page (leave empty for none)
+  front_page: img/ghats.webp  # the painting behind the front page and at the very end
+
+venue:
+  heading: Meet us in Kashi
+  name: The Pinaki Resort
+  place: Varanasi, Uttar Pradesh
+  photo: img/pinaki.webp      # leave empty for none
+  map_link: "https://www.google.com/maps/search/?api=1&query=The+Pinaki+Resort+Varanasi"
+
+music:
+  file: audio/song.mp3        # leave empty for no music
+
+# The celebrations, in the order shown. Add, remove or reorder freely.
+#   date         year-month-day; the weekday is worked out for you
+#   time         shown exactly as written
+#   calendar     start-end in 24-hour time, for "Add to calendar" (leave empty for no link)
+#   note         one or two sentences (leave empty for none)
+#   photo        a picture file (leave empty for none)
+#   photo_shape  round, wide, tall or arch
+events:
+  - name: Tilak
+    date: 2027-02-14
+    time: 3:00 PM onwards
+    calendar: 15:00-18:00
+    note: The tilak ceremony, with blessings from both families.
+    photo: img/thali.webp
+    photo_shape: round
+
+  - name: Sangeet
+    date: 2027-02-14
+    time: 7:01 PM
+    calendar: 19:01-22:30
+    note: An evening of music and dance. Dinner is served alongside.
+    photo: img/dholak.webp
+    photo_shape: wide
+
+  - name: Haldi
+    date: 2027-02-15
+    time: 8:00 AM
+    calendar: 08:00-11:00
+    note: The haldi ceremony, in the morning.
+    photo: img/haldi.webp
+    photo_shape: wide
+
+  - name: Varmala
+    date: 2027-02-15
+    time: "[time to be added]"
+    calendar:
+    note: The exchange of garlands.
+    photo: img/garlands.webp
+    photo_shape: tall
+
+  - name: Mangal Phere
+    date: 2027-02-15
+    time: 4:00 PM
+    calendar: 16:00-18:00
+    note: Seven steps around the sacred fire.
+    photo: img/mandap.webp
+    photo_shape: arch
+
+closing:
+  line: See you in Kashi
+  sign_off: With love and blessings,
+
+# People to call. Leave as [] for none, or replace it with a list like this:
+#   rsvp:
+#     - name: Narasimha Chinni
+#       phone: "+91 XXXXXXXXXX"
+rsvp: []
