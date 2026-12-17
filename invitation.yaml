@@ -33,7 +33,7 @@ groom:
 hosts:
   family: Baranwal Family     # "Baranwal Family invites you", and the sign-off at the end
   blessing: "|| Shree Ganeshay Namah ||"
-  cover_greeting: Shubh Vivah # the small line above the names on the closed doors
+  cover_greeting: Shubh Vivah # the small line above the names on the silk cover
 
 wedding:
   first_day: 2027-02-14       # year-month-day. Drives the calendar, the countdown and the weekday names
@@ -43,7 +43,7 @@ wedding:
   timezone: Asia/Kolkata      # time zone for the wedding
 
 pictures:
-  couple: img/couple-back.webp # the two of you on the front page (leave empty for none)
+  couple: img/couple.webp     # the two of you on the front page (leave empty for none)
   front_page: img/ghats.webp  # the painting behind the front page and at the very end
 
 venue:
