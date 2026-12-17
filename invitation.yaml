@@ -54,7 +54,7 @@ venue:
   map_link: "https://www.google.com/maps/search/?api=1&query=The+Pinaki+Resort+Varanasi"
 
 music:
-  file: audio/song.mp3        # leave empty for no music
+  file: "audio/Kesariya clip 0-49 to 1-34.mp3"   # leave empty for no music
 
 # The celebrations, in the order shown. Add, remove or reorder freely.
 #   date         year-month-day; the weekday is worked out for you
