@@ -82,7 +82,6 @@ events:
     time: "1:00 PM to 3:00 PM"
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 13:00-15:00
-    note: Lunch is served to all guests.
     photo: img/lunch.webp
     photo_shape: round
 
@@ -120,7 +119,6 @@ events:
     duration: About 2.5 hours
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 07:30-10:00
-    note: Breakfast for all guests.
     photo: img/breakfast.webp
     photo_shape: round
 
@@ -140,7 +138,6 @@ events:
     duration: About 3 hours
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 12:00-15:00
-    note: Lunch for family and guests.
     photo: img/lunch.webp
     photo_shape: round
 
@@ -203,7 +200,6 @@ events:
     duration: About 2 hours
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 20:00-22:00
-    note: Dinner for all guests.
     photo: img/dinner.webp
     photo_shape: round
 
