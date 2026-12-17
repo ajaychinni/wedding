@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Srishti &amp; Ajay | Wedding invitation</title>
+<meta name="claude:search" content="A wedding invitation page in rani pink and gold with Banaras watercolour art. Guests read the invitation, light a diya for each function and switch between the two wedding days with tabs. It works like an illustrated e-invite or wedding website.">
 <meta name="description" content="Srishti and Ajay are getting married on 14 and 15 February 2027 at The Pinaki Resort, Varanasi. Open your invitation.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#6a0d3a">
@@ -240,65 +241,41 @@ button{font:inherit;color:inherit}
 .js .step:not(.lit) .pic,.js .step:not(.lit) .arch{filter:saturate(.72) brightness(.97);opacity:.88}
 .step.lit .pic,.step.lit .arch{animation:pop .7s cubic-bezier(.2,.8,.2,1)}
 @keyframes pop{from{transform:scale(.95)}to{transform:none}}
+.day-tabs{display:flex;gap:8px;justify-content:center;margin:22px auto 0;padding:4px;max-width:340px;background:rgba(207,159,54,.14);border:1px solid rgba(207,159,54,.55);border-radius:999px}
+.day-tab{flex:1;min-height:44px;padding:6px 10px;border:0;border-radius:999px;background:none;color:var(--rani-deep);font:400 15px/1.15 var(--serif);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .25s,color .25s}
+.day-tab b{display:block;font-size:17px}
+.day-tab span{font-size:12.5px;font-style:italic;opacity:.85}
+.day-tab[aria-selected="true"]{background:var(--rani);color:var(--ivory);box-shadow:0 4px 10px rgba(106,13,58,.25)}
+.day-tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.steps .step[hidden]{display:none}
+.s-place,.s-dur{font-size:14px;margin-top:2px;color:var(--ink)}
+.s-dur{font-style:italic;opacity:.8}
+.s-place b{font-weight:700;color:var(--rani-deep)}
+.items{margin:6px 0 0;padding-left:18px;font-size:14.5px;line-height:1.5}
+.items li{margin:2px 0}
+.day-note{margin:18px auto 0;max-width:320px;font-style:italic;font-size:14.5px;color:var(--rani-deep)}
+.day-note[hidden]{display:none}
 </style>
 <section class="sec events" id="celebrations" aria-labelledby="events-h">
   <h2 id="events-h">The celebrations</h2>
+  <div class="day-tabs" role="tablist" aria-label="Choose a day" hidden><button type="button" role="tab" class="day-tab" data-day="20270214" aria-selected="false" tabindex="-1"><b>14 Feb</b><span>Sunday</span></button><button type="button" role="tab" class="day-tab" data-day="20270215" aria-selected="true" tabindex="0"><b>15 Feb</b><span>Monday</span></button></div>
   <ol class="steps">
-    <li class="step" style="--n:0">
-      <button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Tilak"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button>
-      <div><h3>Tilak</h3><p class="s-when">Sunday, 14 February 2027</p><p class="s-time">3:00 PM onwards</p></div>
-      <div class="more" id="ev-tilak">
-        <div class="more-in">
-          <p class="note">The tilak ceremony, with blessings from both families.</p>
-          <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti+%26+Ajay:+Tilak&amp;dates=20270214T150000/20270214T180000&amp;ctz=Asia/Kolkata&amp;location=The+Pinaki+Resort,+Varanasi">Add to calendar</a>
-        </div>
-        <img class="pic round" src="img/thali.webp" width="520" height="512" decoding="async" fetchpriority="low" alt="A brass puja thali with kumkum, rice, a lit diya, marigolds and a coconut">
-      </div>
-    </li>
-    <li class="step" style="--n:1">
-      <button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Sangeet"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button>
-      <div><h3>Sangeet</h3><p class="s-when">Sunday, 14 February 2027</p><p class="s-time">7:01 PM</p></div>
-      <div class="more" id="ev-sangeet">
-        <div class="more-in">
-          <p class="note">An evening of music and dance. Dinner is served alongside.</p>
-          <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti+%26+Ajay:+Sangeet&amp;dates=20270214T190100/20270214T223000&amp;ctz=Asia/Kolkata&amp;location=The+Pinaki+Resort,+Varanasi">Add to calendar</a>
-        </div>
-        <img class="pic" src="img/dholak.webp" width="580" height="438" decoding="async" fetchpriority="low" alt="A dholak drum with a pair of ghungroo ankle bells and marigold petals">
-      </div>
-    </li>
-    <li class="step" style="--n:2">
-      <button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Haldi"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button>
-      <div><h3>Haldi</h3><p class="s-when">Monday, 15 February 2027</p><p class="s-time">8:00 AM</p></div>
-      <div class="more" id="ev-haldi">
-        <div class="more-in">
-          <p class="note">The haldi ceremony, in the morning.</p>
-          <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti+%26+Ajay:+Haldi&amp;dates=20270215T080000/20270215T110000&amp;ctz=Asia/Kolkata&amp;location=The+Pinaki+Resort,+Varanasi">Add to calendar</a>
-        </div>
-        <img class="pic" src="img/haldi.webp" width="580" height="471" decoding="async" fetchpriority="low" alt="A brass bowl of turmeric paste on mango leaves, with marigold petals">
-      </div>
-    </li>
-    <li class="step" style="--n:3">
-      <button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Varmala"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button>
-      <div><h3>Varmala</h3><p class="s-when">Monday, 15 February 2027</p><p class="s-time"><span class="todo">time to be added</span></p></div>
-      <div class="more" id="ev-varmala">
-        <div class="more-in">
-          <p class="note">The exchange of garlands.</p>
-        </div>
-        <img class="pic tall" src="img/garlands.webp" width="440" height="483" decoding="async" fetchpriority="low" alt="Two wedding garlands of roses, jasmine and marigold">
-      </div>
-    </li>
-    <li class="step" style="--n:4">
-      <button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Mangal Phere"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button>
-      <div><h3>Mangal Phere</h3><p class="s-when">Monday, 15 February 2027</p><p class="s-time">4:00 PM</p></div>
-      <div class="more" id="ev-phere">
-        <div class="more-in">
-          <p class="note">Seven steps around the sacred fire.</p>
-          <a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti+%26+Ajay:+Mangal+Phere&amp;dates=20270215T160000/20270215T180000&amp;ctz=Asia/Kolkata&amp;location=The+Pinaki+Resort,+Varanasi">Add to calendar</a>
-        </div>
-        <div class="arch"><img src="img/mandap.webp" width="720" height="960" decoding="async" fetchpriority="low" alt="Painted wedding mandap on a ghat beside the Ganga at dusk"></div>
-      </div>
-    </li>
+    <li class="step" style="--n:0" data-day="20270214"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Check-in"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Check-in</h3><p class="s-when">Sunday, 14 February 2027</p><p class="s-time">1:00 PM onwards</p></div><div class="more"><div class="more-in"><p class="note">Guest check-in and welcome.</p><a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti%20%26%20Ajay%3A%20Check-in&amp;dates=20270214T130000/20270214T150000&amp;ctz=Asia%2FKolkata&amp;location=The%20Pinaki%20Resort%2C%20Varanasi">Add to calendar</a></div></div></li>
+    <li class="step" style="--n:1" data-day="20270214"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Lunch"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Lunch</h3><p class="s-when">Sunday, 14 February 2027</p><p class="s-time">1:00 PM to 3:00 PM</p></div><div class="more"><div class="more-in"><p class="note">Lunch is served to all guests.</p><a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti%20%26%20Ajay%3A%20Lunch&amp;dates=20270214T130000/20270214T150000&amp;ctz=Asia%2FKolkata&amp;location=The%20Pinaki%20Resort%2C%20Varanasi">Add to calendar</a></div></div></li>
+    <li class="step" style="--n:2" data-day="20270214"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Tilak"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Tilak</h3><p class="s-when">Sunday, 14 February 2027</p><p class="s-time">3:00 PM onwards</p></div><div class="more"><div class="more-in"><p class="note">The tilak ceremony, with blessings.</p><a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti%20%26%20Ajay%3A%20Tilak&amp;dates=20270214T150000/20270214T180000&amp;ctz=Asia%2FKolkata&amp;location=The%20Pinaki%20Resort%2C%20Varanasi">Add to calendar</a></div><img class="pic round" src="img/thali.webp" decoding="async" alt="A brass puja thali with kumkum, rice, a lit diya, marigolds and a coconut"></div></li>
+    <li class="step" style="--n:3" data-day="20270214"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Engagement ceremony"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Engagement ceremony</h3><p class="s-when">Sunday, 14 February 2027</p><p class="s-time">6:00 PM to 6:45 PM</p></div><div class="more"><div class="more-in"><ul class="items"><li>The bride receives a gift from the groom's mother, with the help of the priest</li><li>Ring exchange ceremony</li></ul><a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti%20%26%20Ajay%3A%20Engagement%20ceremony&amp;dates=20270214T180000/20270214T184500&amp;ctz=Asia%2FKolkata&amp;location=The%20Pinaki%20Resort%2C%20Varanasi">Add to calendar</a></div></div></li>
+    <li class="step" style="--n:4" data-day="20270214"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Sangeet"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Sangeet</h3><p class="s-when">Sunday, 14 February 2027</p><p class="s-time">7:00 PM to 10:00 or 11:00 PM</p></div><div class="more"><div class="more-in"><p class="note">Music, dance and celebration. Dinner is served during the Sangeet.</p><a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti%20%26%20Ajay%3A%20Sangeet&amp;dates=20270214T190000/20270214T230000&amp;ctz=Asia%2FKolkata&amp;location=The%20Pinaki%20Resort%2C%20Varanasi">Add to calendar</a></div><img class="pic" src="img/dholak.webp" decoding="async" alt="A dholak drum with a pair of ghungroo ankle bells and marigold petals"></div></li>
+    <li class="step" style="--n:0" data-day="20270215"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Breakfast"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Breakfast</h3><p class="s-when">Monday, 15 February 2027</p><p class="s-time">7:30 AM to 10:00 AM</p><p class="s-dur">About 2.5 hours</p></div><div class="more"><div class="more-in"><p class="note">Breakfast for all guests.</p><a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti%20%26%20Ajay%3A%20Breakfast&amp;dates=20270215T073000/20270215T100000&amp;ctz=Asia%2FKolkata&amp;location=The%20Pinaki%20Resort%2C%20Varanasi">Add to calendar</a></div></div></li>
+    <li class="step" style="--n:1" data-day="20270215"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Haldi"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Haldi</h3><p class="s-when">Monday, 15 February 2027</p><p class="s-time">8:00 AM to 11:00 AM</p><p class="s-dur">About 3 hours</p></div><div class="more"><div class="more-in"><p class="note">The haldi ceremony.</p><a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti%20%26%20Ajay%3A%20Haldi&amp;dates=20270215T080000/20270215T110000&amp;ctz=Asia%2FKolkata&amp;location=The%20Pinaki%20Resort%2C%20Varanasi">Add to calendar</a></div><img class="pic" src="img/haldi.webp" decoding="async" alt="A brass bowl of turmeric paste on mango leaves, with marigold petals"></div></li>
+    <li class="step" style="--n:2" data-day="20270215"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Lunch"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Lunch</h3><p class="s-when">Monday, 15 February 2027</p><p class="s-time">12:00 PM to 3:00 PM</p><p class="s-dur">About 3 hours</p></div><div class="more"><div class="more-in"><p class="note">Lunch for family and guests.</p><a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti%20%26%20Ajay%3A%20Lunch&amp;dates=20270215T120000/20270215T150000&amp;ctz=Asia%2FKolkata&amp;location=The%20Pinaki%20Resort%2C%20Varanasi">Add to calendar</a></div></div></li>
+    <li class="step" style="--n:3" data-day="20270215"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Barat"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Barat</h3><p class="s-when">Monday, 15 February 2027</p><p class="s-time">3:00 PM</p><p class="s-dur">About 1 hour</p></div><div class="more"><div class="more-in"><p class="note">The groom's procession arrives at the venue.</p><a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti%20%26%20Ajay%3A%20Barat&amp;dates=20270215T150000/20270215T160000&amp;ctz=Asia%2FKolkata&amp;location=The%20Pinaki%20Resort%2C%20Varanasi">Add to calendar</a></div></div></li>
+    <li class="step" style="--n:4" data-day="20270215"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Dwar Puja"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Dwar Puja</h3><p class="s-when">Monday, 15 February 2027</p><p class="s-time">After the Barat</p><p class="s-dur">About 30 to 45 minutes</p></div><div class="more"><div class="more-in"><p class="note">The groom is welcomed by the bride's mother and the other ladies of the family.</p></div></div></li>
+    <li class="step" style="--n:0" data-day="20270215"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Jaimala"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Jaimala</h3><p class="s-when">Monday, 15 February 2027</p><p class="s-time">After the Dwar Puja</p><p class="s-dur">About 30 to 45 minutes</p></div><div class="more"><div class="more-in"><p class="note">The exchange of garlands.</p></div><img class="pic tall" src="img/garlands.webp" decoding="async" alt="Two wedding garlands of roses, jasmine and marigold"></div></li>
+    <li class="step" style="--n:1" data-day="20270215"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Wedding"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Wedding</h3><p class="s-when">Monday, 15 February 2027</p><p class="s-time">4:00 PM to 6:00 PM</p><p class="s-dur">About 2 hours</p></div><div class="more"><div class="more-in"><p class="note">The wedding ceremony, with seven steps around the sacred fire.</p><a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti%20%26%20Ajay%3A%20Wedding&amp;dates=20270215T160000/20270215T180000&amp;ctz=Asia%2FKolkata&amp;location=The%20Pinaki%20Resort%2C%20Varanasi">Add to calendar</a></div><div class="arch"><img src="img/mandap.webp" decoding="async" alt="Painted wedding mandap on a ghat beside the Ganga at dusk"></div></div></li>
+    <li class="step" style="--n:2" data-day="20270215"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Post-marriage rituals"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Post-marriage rituals</h3><p class="s-when">Monday, 15 February 2027</p><p class="s-time">After the wedding</p><p class="s-dur">About 30 to 45 minutes</p></div><div class="more"><div class="more-in"><ul class="items"><li>Nakshatra Darshan</li><li>The bride and groom go to the room for puja</li><li>Vidai Rasam</li></ul></div></div></li>
+    <li class="step" style="--n:3" data-day="20270215"><button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for Wedding dinner"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button><div><h3>Wedding dinner</h3><p class="s-when">Monday, 15 February 2027</p><p class="s-time">8:00 PM onwards</p><p class="s-dur">About 2 hours</p></div><div class="more"><div class="more-in"><p class="note">Dinner for all guests.</p><a class="cal-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Srishti%20%26%20Ajay%3A%20Wedding%20dinner&amp;dates=20270215T200000/20270215T220000&amp;ctz=Asia%2FKolkata&amp;location=The%20Pinaki%20Resort%2C%20Varanasi">Add to calendar</a></div></div></li>
   </ol>
+  <p class="day-note" hidden></p>
 </section>
 
 <div class="zari"></div>
@@ -512,7 +489,7 @@ button{font:inherit;color:inherit}
   });
 
   /* ---- the details: invitation.yaml, laid over the built-in copy of the same details ---- */
-  var D = {"show_first":"bride","bride":{"name":"Srishti","family":["Granddaughter of [names to be added]","Daughter of [names to be added]"]},"groom":{"name":"Ajay","family":["Grandson of Late Chinni Lakshmana Rao & Late Chinni Hymavathi","Son of Narasimha Chinni & Renuka Chinni","Hyderabad"]},"hosts":{"family":"Baranwal Family","blessing":"|| Shree Ganeshay Namah ||","cover_greeting":"Shubh Vivah"},"wedding":{"first_day":"2027-02-14","last_day":"2027-02-15","dates_text":"14 & 15 February 2027","city":"Varanasi","timezone":"Asia/Kolkata"},"pictures":{"couple":"img/couple.webp","front_page":"img/ghats.webp"},"venue":{"heading":"Meet us in Kashi","name":"The Pinaki Resort","place":"Varanasi, Uttar Pradesh","photo":"img/pinaki.webp","map_link":"https://www.google.com/maps/search/?api=1&query=The+Pinaki+Resort+Varanasi"},"music":{"file":""},"events":[{"name":"Tilak","date":"2027-02-14","time":"3:00 PM onwards","calendar":"15:00-18:00","note":"The tilak ceremony, with blessings from both families.","photo":"img/thali.webp","photo_shape":"round"},{"name":"Sangeet","date":"2027-02-14","time":"7:01 PM","calendar":"19:01-22:30","note":"An evening of music and dance. Dinner is served alongside.","photo":"img/dholak.webp","photo_shape":"wide"},{"name":"Haldi","date":"2027-02-15","time":"8:00 AM","calendar":"08:00-11:00","note":"The haldi ceremony, in the morning.","photo":"img/haldi.webp","photo_shape":"wide"},{"name":"Varmala","date":"2027-02-15","time":"[time to be added]","calendar":null,"note":"The exchange of garlands.","photo":"img/garlands.webp","photo_shape":"tall"},{"name":"Mangal Phere","date":"2027-02-15","time":"4:00 PM","calendar":"16:00-18:00","note":"Seven steps around the sacred fire.","photo":"img/mandap.webp","photo_shape":"arch"}],"closing":{"line":"See you in Kashi","sign_off":"With love and blessings,"},"rsvp":[]};
+  var D = {"show_first":"bride","bride":{"name":"Srishti","family":["Granddaughter of [names to be added]","Daughter of [names to be added]"]},"groom":{"name":"Ajay","family":["Grandson of Late Chinni Lakshmana Rao & Late Chinni Hymavathi","Son of Narasimha Chinni & Renuka Chinni","Hyderabad"]},"hosts":{"family":"Baranwal Family","blessing":"|| Shree Ganeshay Namah ||","cover_greeting":"Shubh Vivah"},"wedding":{"first_day":"2027-02-14","last_day":"2027-02-15","dates_text":"14 & 15 February 2027","city":"Varanasi","timezone":"Asia/Kolkata"},"pictures":{"couple":"img/couple.webp","front_page":"img/ghats.webp"},"venue":{"heading":"Meet us in Kashi","name":"The Pinaki Resort","place":"Varanasi, Uttar Pradesh","photo":"img/pinaki.webp","map_link":"https://www.google.com/maps/search/?api=1&query=The+Pinaki+Resort+Varanasi"},"music":{"file":"audio/Kesariya clip 0-49 to 1-34.mp3"},"events":[{"name":"Check-in","date":"2027-02-14","time":"1:00 PM onwards","calendar":"13:00-15:00","place":"","note":"Guest check-in and welcome.","photo":"","photo_shape":"round"},{"name":"Lunch","date":"2027-02-14","time":"1:00 PM to 3:00 PM","calendar":"13:00-15:00","place":"","note":"Lunch is served to all guests.","photo":"","photo_shape":"round"},{"name":"Tilak","date":"2027-02-14","time":"3:00 PM onwards","calendar":"15:00-18:00","place":"","note":"The tilak ceremony, with blessings.","photo":"img/thali.webp","photo_shape":"round"},{"name":"Engagement ceremony","date":"2027-02-14","time":"6:00 PM to 6:45 PM","calendar":"18:00-18:45","place":"","items":["The bride receives a gift from the groom's mother, with the help of the priest","Ring exchange ceremony"],"photo":"","photo_shape":"round"},{"name":"Sangeet","date":"2027-02-14","time":"7:00 PM to 10:00 or 11:00 PM","calendar":"19:00-23:00","place":"","note":"Music, dance and celebration. Dinner is served during the Sangeet.","photo":"img/dholak.webp","photo_shape":"wide"},{"name":"Breakfast","date":"2027-02-15","time":"7:30 AM to 10:00 AM","duration":"About 2.5 hours","calendar":"07:30-10:00","place":"","note":"Breakfast for all guests.","photo":"","photo_shape":"round"},{"name":"Haldi","date":"2027-02-15","time":"8:00 AM to 11:00 AM","duration":"About 3 hours","calendar":"08:00-11:00","place":"","note":"The haldi ceremony.","photo":"img/haldi.webp","photo_shape":"wide"},{"name":"Lunch","date":"2027-02-15","time":"12:00 PM to 3:00 PM","duration":"About 3 hours","calendar":"12:00-15:00","place":"","note":"Lunch for family and guests.","photo":"","photo_shape":"round"},{"name":"Barat","date":"2027-02-15","time":"3:00 PM","duration":"About 1 hour","calendar":"15:00-16:00","place":"","note":"The groom's procession arrives at the venue.","photo":"","photo_shape":"wide"},{"name":"Dwar Puja","date":"2027-02-15","time":"After the Barat","duration":"About 30 to 45 minutes","calendar":null,"place":"","note":"The groom is welcomed by the bride's mother and the other ladies of the family.","photo":"","photo_shape":"round"},{"name":"Jaimala","date":"2027-02-15","time":"After the Dwar Puja","duration":"About 30 to 45 minutes","calendar":null,"place":"","note":"The exchange of garlands.","photo":"img/garlands.webp","photo_shape":"tall"},{"name":"Wedding","date":"2027-02-15","time":"4:00 PM to 6:00 PM","duration":"About 2 hours","calendar":"16:00-18:00","place":"","note":"The wedding ceremony, with seven steps around the sacred fire.","photo":"img/mandap.webp","photo_shape":"arch"},{"name":"Post-marriage rituals","date":"2027-02-15","time":"After the wedding","duration":"About 30 to 45 minutes","calendar":null,"place":"","items":["Nakshatra Darshan","The bride and groom go to the room for puja","Vidai Rasam"],"photo":"","photo_shape":"round"},{"name":"Wedding dinner","date":"2027-02-15","time":"8:00 PM onwards","duration":"About 2 hours","calendar":"20:00-22:00","place":"","note":"Dinner for all guests.","photo":"","photo_shape":"round"}],"closing":{"line":"See you in Kashi","sign_off":"With love and blessings,"},"rsvp":[],"day_notes":[{"date":"2027-02-14","note":"Day 1 ends with an overnight stay at the venue."},{"date":"2027-02-15","note":"Timings are a guide and may shift a little on the day."}]};
   var WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var ALT = { 'img/thali.webp': 'A brass puja thali with kumkum, rice, a lit diya, marigolds and a coconut', 'img/dholak.webp': 'A dholak drum with a pair of ghungroo ankle bells and marigold petals', 'img/haldi.webp': 'A brass bowl of turmeric paste on mango leaves, with marigold petals', 'img/garlands.webp': 'Two wedding garlands of roses, jasmine and marigold', 'img/mandap.webp': 'Painted wedding mandap on a ghat beside the Ganga at dusk', 'img/pinaki.webp': 'The Pinaki Resort in Varanasi at dusk: white cottages with blue roofs around a pool' };
   function str(v) { return v == null ? '' : Array.isArray(v) ? '[' + v.join(', ') + ']' : v instanceof Date ? v.toISOString().slice(0, 10) : String(v).trim(); }
@@ -552,8 +529,41 @@ button{font:inherit;color:inherit}
     }
     var lamp = '<button type="button" class="lamp" aria-pressed="false" aria-label="Light the diya for ' + esc(name) + '"><img class="d-off" src="img/diya-off.webp" width="280" height="232" decoding="async" alt=""><img class="d-on" src="img/diya-on.webp" width="280" height="232" decoding="async" alt=""></button>';
     var img = photo ? '<img' + (shape === 'arch' ? '' : ' class="pic' + (shape === 'round' ? ' round' : shape === 'tall' ? ' tall' : '') + '"') + ' src="' + esc(photo) + '" decoding="async" alt="' + esc(str(ev.photo_alt) || ALT[photo] || '') + '">' : '';
-    return '<li class="step" style="--n:' + Math.min(k, 4) + '">' + lamp + '<div><h3>' + esc(name) + '</h3>' + (d ? '<p class="s-when">' + WD[d.w] + ', ' + d.d + ' ' + MON[d.m] + ' ' + d.y + '</p>' : '') + (time ? '<p class="s-time">' + rich(time) + '</p>' : '') + '</div>' +
-      '<div class="more"><div class="more-in">' + (note ? '<p class="note">' + rich(note) + '</p>' : '') + (link ? '<a class="cal-link" href="' + esc(link) + '">Add to calendar</a>' : '') + '</div>' + (shape === 'arch' && img ? '<div class="arch">' + img + '</div>' : img) + '</div></li>';
+    var place = str(ev.place), dur = str(ev.duration), items = list(ev.items).map(str).filter(Boolean);
+    return '<li class="step" style="--n:' + (k % 5) + '"' + (d ? ' data-day="' + stamp(d) + '"' : '') + '>' + lamp + '<div><h3>' + esc(name) + '</h3>' + (d ? '<p class="s-when">' + WD[d.w] + ', ' + d.d + ' ' + MON[d.m] + ' ' + d.y + '</p>' : '') + (time ? '<p class="s-time">' + rich(time) + '</p>' : '') + (place ? '<p class="s-place"><b>Where:</b> ' + rich(place) + '</p>' : '') + (dur ? '<p class="s-dur">' + rich(dur) + '</p>' : '') + '</div>' +
+      '<div class="more"><div class="more-in">' + (note ? '<p class="note">' + rich(note) + '</p>' : '') + (items.length ? '<ul class="items">' + items.map(function (x) { return '<li>' + rich(x) + '</li>'; }).join('') + '</ul>' : '') + (link ? '<a class="cal-link" href="' + esc(link) + '">Add to calendar</a>' : '') + '</div>' + (shape === 'arch' && img ? '<div class="arch">' + img + '</div>' : img) + '</div></li>';
+  }
+  /* ---- tabs: one per day, so guests can switch between the days ---- */
+  var dayPick = null;
+  function showDay(key, notes) {
+    dayPick = key;
+    qsa('.day-tab').forEach(function (b) { var on = b.getAttribute('data-day') === key; b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1; });
+    qsa('.steps .step').forEach(function (s) { var d = s.getAttribute('data-day'); s.hidden = !!(key && d && d !== key); });
+    var n = qs('.day-note'), t = notes && notes[key] || '';
+    if (n) { n.innerHTML = t; n.hidden = !t; }
+  }
+  function dayTabs(S) {
+    var bar = qs('.day-tabs'), keys = [], info = {}, notes = {}, now = new Date(), today, pick;
+    if (!bar) return;
+    list(S.events).forEach(function (ev) { var d = ev && typeof ev === 'object' ? day(ev.date) : null, k; if (!d) return; k = stamp(d); if (!info[k]) { info[k] = d; keys.push(k); } });
+    list(S.day_notes).forEach(function (x) { var d = x && typeof x === 'object' ? day(x.date) : null; if (d && str(x.note)) notes[stamp(d)] = rich(x.note); });
+    if (keys.length < 2) { bar.hidden = true; bar.innerHTML = ''; showDay(keys[0] || null, notes); return; }
+    keys.sort();
+    bar.innerHTML = keys.map(function (k) { var d = info[k]; return '<button type="button" role="tab" class="day-tab" data-day="' + k + '" aria-selected="false"><b>' + d.d + ' ' + MON[d.m].slice(0, 3) + '</b><span>' + WD[d.w] + '</span></button>'; }).join('');
+    bar.hidden = false;
+    today = String(now.getFullYear()) + ('0' + (now.getMonth() + 1)).slice(-2) + ('0' + now.getDate()).slice(-2);
+    pick = keys.indexOf(dayPick) >= 0 ? dayPick : keys.indexOf(today) >= 0 ? today : keys[0];
+    if (!bar.wired) {
+      bar.wired = true;
+      bar.addEventListener('click', function (e) { var b = e.target.closest ? e.target.closest('.day-tab') : null; if (b) { showDay(b.getAttribute('data-day'), bar.notes); ring(.12, 990); } });
+      bar.addEventListener('keydown', function (e) {
+        var tabs = qsa('.day-tab'), i = tabs.indexOf ? tabs.indexOf(document.activeElement) : [].indexOf.call(tabs, document.activeElement);
+        if (i < 0 || (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft')) return;
+        e.preventDefault(); i = (i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length; tabs[i].focus(); showDay(tabs[i].getAttribute('data-day'), bar.notes);
+      });
+    }
+    bar.notes = notes;
+    showDay(pick, notes);
   }
   function render(S) {
     var gf = /^groom/i.test(str(S.show_first)), p1 = gf ? S.groom : S.bride, p2 = gf ? S.bride : S.groom, H = S.hosts, W = S.wedding, V = S.venue, P = S.pictures;
@@ -580,7 +590,7 @@ button{font:inherit;color:inherit}
       qsa('#dates .btn').forEach(function (e) { e.href = gcal(names + ' wedding', stamp(a) + '/' + stamp(b, 1), str(V.name) + ', ' + str(V.place)); });
       countdown(a, b);
     }
-    if (Array.isArray(S.events)) { html('.steps', S.events.map(function (ev, k) { return ev && typeof ev === 'object' ? eventHTML(ev, k, names, where, tz) : ''; }).join('')); initSteps(); }
+    if (Array.isArray(S.events)) { html('.steps', S.events.map(function (ev, k) { return ev && typeof ev === 'object' ? eventHTML(ev, k, names, where, tz) : ''; }).join('')); dayTabs(S); initSteps(); }
     text('#venue-h', V.heading); text('.venue-name', V.name); text('.venue-place', V.place); pic(qs('.venue-photo img'), V.photo, ALT[str(V.photo)] || str(V.name));
     qsa('#venue .btn').forEach(function (e) { e.hidden = !str(V.map_link); if (str(V.map_link)) e.href = str(V.map_link); });
     text('.bye', S.closing.line); text('.love', S.closing.sign_off); text('.family', H.family);
@@ -602,6 +612,7 @@ button{font:inherit;color:inherit}
   function settle() { if (!settled) { settled = true; initSteps(); } }
   function warn(msg) { var n = $('cfg-note'); if (n) { n.textContent = msg; n.hidden = false; } }
   countdown(day(D.wedding.first_day), day(D.wedding.last_day));
+  try { render(D); } catch (e) {}
   if (window.fetch && window.jsyaml) {
     fetch('invitation.yaml', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : null; }).then(function (t) {
       if (t == null) return;
