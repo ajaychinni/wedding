@@ -178,6 +178,18 @@ events:
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 16:00-18:00
     note: The wedding ceremony, with seven steps around the sacred fire.
+    items:
+      - Groom Puja
+      - Kanya Daan
+      - Pani Grahan
+      - Sindoor Daan
+      - Phere
+      - Ashirwad
+      - Odugu
+      - Jeelakarra Bellam
+      - Mangalya Dharanam
+      - Talambralu / Akshat
+      - Arundhati Darshana
     photo: img/mandap.webp
     photo_shape: arch
 
@@ -188,9 +200,11 @@ events:
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar:
     items:
-      - Nakshatra Darshan
-      - The bride and groom go to the room for puja
-      - Vidai Rasam
+      - Kohvar ritual
+      - Return to the Mandap
+      - Vidai
+      - Groom's side family rituals (about 30 minutes)
+      - Bride returns with her family
     photo: img/rituals.webp
     photo_shape: wide
 
