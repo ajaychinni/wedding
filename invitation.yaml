@@ -20,14 +20,14 @@ show_first: bride             # bride or groom: whose name and family come first
 bride:
   name: Srishti
   family:                     # the lines under her name in the letter
-    - "Granddaughter of [names to be added]"
-    - "Daughter of [names to be added]"
+    - "Gd/o Late Mrs. Saroj Baranwal & Mr. Radhe Shyam Baranwal"
+    - "D/o Mrs. Nibha Baranwal & Mr. Sunil Baranwal"
 
 groom:
   name: Ajay
   family:
-    - Grandson of Late Chinni Lakshmana Rao & Late Chinni Hymavathi
-    - Son of Narasimha Chinni & Renuka Chinni
+    - "Gs/o Late Mrs. Chinni Hymavathi & Late Mr. Chinni Lakshmana Rao"
+    - "S/o Mrs. Renuka Chinni & Mr. Narasimha Chinni"
     - Hyderabad
 
 hosts:
