@@ -40,7 +40,7 @@ wedding:
   last_day: 2027-02-15
   dates_text: 14 & 15 February 2027
   city: Varanasi
-  timezone: Asia/Kolkata      # used by the "Add to calendar" links
+  timezone: Asia/Kolkata      # time zone for the wedding
 
 pictures:
   couple: img/couple.webp     # the two of you on the front page (leave empty for none)
@@ -62,7 +62,7 @@ music:
 #   time         shown exactly as written
 #   duration     roughly how long, shown under the time (leave empty for none)
 #   place        the hall or lawn at the resort (leave empty to hide the line)
-#   calendar     start-end in 24-hour time, for "Add to calendar" (leave empty for no link)
+#   calendar     start-end in 24-hour time (not shown on the page for now)
 #   note         one or two sentences (leave empty for none)
 #   items        a short list of what happens (leave out for none)
 #   photo        a picture file (leave empty for none)
