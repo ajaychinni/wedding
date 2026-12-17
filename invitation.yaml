@@ -101,7 +101,6 @@ events:
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 18:00-18:45
     items:
-      - "The bride receives a gift from the groom's mother, with the help of the priest"
       - Ring exchange ceremony
     photo:
     photo_shape: round
@@ -117,7 +116,7 @@ events:
 
   - name: Breakfast
     date: 2027-02-15
-    time: "7:30 AM to 10:00 AM"
+    time: "7:30 AM"
     duration: About 2.5 hours
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 07:30-10:00
@@ -127,7 +126,7 @@ events:
 
   - name: Haldi
     date: 2027-02-15
-    time: "8:00 AM to 11:00 AM"
+    time: "8:00 AM"
     duration: About 3 hours
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 08:00-11:00
@@ -137,7 +136,7 @@ events:
 
   - name: Lunch
     date: 2027-02-15
-    time: "12:00 PM to 3:00 PM"
+    time: "12:00 PM"
     duration: About 3 hours
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 12:00-15:00
@@ -177,7 +176,7 @@ events:
 
   - name: Wedding
     date: 2027-02-15
-    time: "4:00 PM to 6:00 PM"
+    time: "4:00 PM"
     duration: About 2 hours
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 16:00-18:00
