@@ -61,7 +61,7 @@ music:
 #   date         year-month-day; the weekday is worked out for you
 #   time         shown exactly as written
 #   duration     roughly how long, shown under the time (leave empty for none)
-#   place        the hall or lawn at the resort; shown only once you fill it in
+#   place        the hall or lawn at the resort (leave empty to hide the line)
 #   calendar     start-end in 24-hour time, for "Add to calendar" (leave empty for no link)
 #   note         one or two sentences (leave empty for none)
 #   items        a short list of what happens (leave out for none)
@@ -71,7 +71,7 @@ events:
   - name: Check-in
     date: 2027-02-14
     time: "1:00 PM onwards"
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 13:00-15:00
     note: Guest check-in and welcome.
     photo:
@@ -80,7 +80,7 @@ events:
   - name: Lunch
     date: 2027-02-14
     time: "1:00 PM to 3:00 PM"
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 13:00-15:00
     note: Lunch is served to all guests.
     photo:
@@ -89,7 +89,7 @@ events:
   - name: Tilak
     date: 2027-02-14
     time: "3:00 PM onwards"
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 15:00-18:00
     note: The tilak ceremony, with blessings.
     photo: img/thali.webp
@@ -98,7 +98,7 @@ events:
   - name: Engagement ceremony
     date: 2027-02-14
     time: "6:00 PM to 6:45 PM"
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 18:00-18:45
     items:
       - "The bride receives a gift from the groom's mother, with the help of the priest"
@@ -108,8 +108,8 @@ events:
 
   - name: Sangeet
     date: 2027-02-14
-    time: "7:00 PM to 10:00 or 11:00 PM"
-    place:            # e.g. the hall name, add it when you know
+    time: "7:00 PM to 11:00 PM"
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 19:00-23:00
     note: Music, dance and celebration. Dinner is served during the Sangeet.
     photo: img/dholak.webp
@@ -119,7 +119,7 @@ events:
     date: 2027-02-15
     time: "7:30 AM to 10:00 AM"
     duration: About 2.5 hours
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 07:30-10:00
     note: Breakfast for all guests.
     photo:
@@ -129,7 +129,7 @@ events:
     date: 2027-02-15
     time: "8:00 AM to 11:00 AM"
     duration: About 3 hours
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 08:00-11:00
     note: The haldi ceremony.
     photo: img/haldi.webp
@@ -139,7 +139,7 @@ events:
     date: 2027-02-15
     time: "12:00 PM to 3:00 PM"
     duration: About 3 hours
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 12:00-15:00
     note: Lunch for family and guests.
     photo:
@@ -149,7 +149,7 @@ events:
     date: 2027-02-15
     time: "3:00 PM"
     duration: About 1 hour
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 15:00-16:00
     note: "The groom's procession arrives at the venue."
     photo:
@@ -159,7 +159,7 @@ events:
     date: 2027-02-15
     time: After the Barat
     duration: About 30 to 45 minutes
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar:
     note: "The groom is welcomed by the bride's mother and the other ladies of the family."
     photo:
@@ -169,7 +169,7 @@ events:
     date: 2027-02-15
     time: After the Dwar Puja
     duration: About 30 to 45 minutes
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar:
     note: The exchange of garlands.
     photo: img/garlands.webp
@@ -179,7 +179,7 @@ events:
     date: 2027-02-15
     time: "4:00 PM to 6:00 PM"
     duration: About 2 hours
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 16:00-18:00
     note: The wedding ceremony, with seven steps around the sacred fire.
     photo: img/mandap.webp
@@ -189,7 +189,7 @@ events:
     date: 2027-02-15
     time: After the wedding
     duration: About 30 to 45 minutes
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar:
     items:
       - Nakshatra Darshan
@@ -202,7 +202,7 @@ events:
     date: 2027-02-15
     time: "8:00 PM onwards"
     duration: About 2 hours
-    place:            # e.g. the hall name, add it when you know
+    place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 20:00-22:00
     note: Dinner for all guests.
     photo:
