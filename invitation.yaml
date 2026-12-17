@@ -219,8 +219,6 @@ events:
 
 # A line shown under each day's list (leave empty for none).
 day_notes:
-  - date: 2027-02-14
-    note: Day 1 ends with an overnight stay at the venue.
   - date: 2027-02-15
     note: Timings are a guide and may shift a little on the day.
 
