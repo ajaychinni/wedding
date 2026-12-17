@@ -74,7 +74,7 @@ events:
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 13:00-15:00
     note: Guest check-in and welcome.
-    photo:
+    photo: img/checkin.webp
     photo_shape: round
 
   - name: Lunch
@@ -83,7 +83,7 @@ events:
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 13:00-15:00
     note: Lunch is served to all guests.
-    photo:
+    photo: img/lunch.webp
     photo_shape: round
 
   - name: Tilak
@@ -102,8 +102,8 @@ events:
     calendar: 18:00-18:45
     items:
       - Ring exchange ceremony
-    photo:
-    photo_shape: round
+    photo: img/rings.webp
+    photo_shape: wide
 
   - name: Sangeet
     date: 2027-02-14
@@ -121,7 +121,7 @@ events:
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 07:30-10:00
     note: Breakfast for all guests.
-    photo:
+    photo: img/breakfast.webp
     photo_shape: round
 
   - name: Haldi
@@ -141,7 +141,7 @@ events:
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 12:00-15:00
     note: Lunch for family and guests.
-    photo:
+    photo: img/lunch.webp
     photo_shape: round
 
   - name: Barat
@@ -151,7 +151,7 @@ events:
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 15:00-16:00
     note: "The groom's procession arrives at the venue."
-    photo:
+    photo: img/barat.webp
     photo_shape: wide
 
   - name: Dwar Puja
@@ -161,8 +161,8 @@ events:
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar:
     note: "The groom is welcomed by the bride's mother and the other ladies of the family."
-    photo:
-    photo_shape: round
+    photo: img/dwar-puja.webp
+    photo_shape: tall
 
   - name: Jaimala
     date: 2027-02-15
@@ -194,8 +194,8 @@ events:
       - Nakshatra Darshan
       - The bride and groom go to the room for puja
       - Vidai Rasam
-    photo:
-    photo_shape: round
+    photo: img/rituals.webp
+    photo_shape: wide
 
   - name: Wedding dinner
     date: 2027-02-15
@@ -204,7 +204,7 @@ events:
     place: "The Pinaki Resort, hall to be announced"   # change to the hall name when you know it
     calendar: 20:00-22:00
     note: Dinner for all guests.
-    photo:
+    photo: img/dinner.webp
     photo_shape: round
 
 # A line shown under each day's list (leave empty for none).
