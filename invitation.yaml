@@ -38,7 +38,7 @@ hosts:
 wedding:
   first_day: 2027-02-14       # year-month-day. Drives the calendar, the countdown and the weekday names
   last_day: 2027-02-15
-  dates_text: 14 & 15 February 2027
+  dates_text: 14th & 15th February 2027
   city: Varanasi
   timezone: Asia/Kolkata      # time zone for the wedding
 
